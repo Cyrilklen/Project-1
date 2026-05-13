@@ -156,24 +156,31 @@ p:hover {
     object-fit: cover;
 }
 
-
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
       
-
+}
 </style>
 
 
 <script> /*this is a function that allows me to use and if/else statement. usually functions help me when i want to call on a specific element later in my code*/
 function showPrice(service) {
+      let message = "";
     if (service === 'artist') {
-        alert("To get an artist: $100/hr");
+        message = "To get an artist: $100/hr";
     } 
     else if (service === 'business') {
-        alert("To get a Businessman: $150/hr");
+        message = "To get a Businessman: $150/hr";
     } 
     else if (service === 'healthcare') {
-        alert("Healthcare: $120/person");
+        message = "Healthcare: $120/person";
     }
+     document.getElementById("showPrice").innerHTML = message;
 }
+
 
 
 
@@ -232,7 +239,7 @@ function showPrice(service) {
 
 <tbody>
     <tr>
-        <td> .showPrice</td>
+       <td id="showPrice">Click a button to see pricing</td>
     </tr>
 </tbody> <!--here, i called on my function so that whatever the user clicks on appears in the box-->
 </table>
